@@ -1,0 +1,13 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-logo="https://vantage-resources.lulzy.eu/previews/vmusic_stream.jpg", Vintage Music
+https://hls.vantagetv.ee/vmusic_stream/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://vantage-resources.lulzy.eu/previews/vdance_stream.jpg", Vintage Dance
+https://hls.vantagetv.ee/vdance_stream/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://vantage-resources.lulzy.eu/previews/vrock_stream.jpg", Vintage Rock
+https://hls.vantagetv.ee/vrock_stream/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://vantage-resources.lulzy.eu/previews/vclassic_stream.jpg", Vantage Classic (Test Channel)
+https://hls.vantagetv.ee/vclassic_stream/index.m3u8
